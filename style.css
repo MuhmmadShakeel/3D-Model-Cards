@@ -1,0 +1,79 @@
+/* Modern, responsive calculator styling */
+:root{
+  --bg:#0f1724;
+  --panel:#0b1220;
+  --accent:#7c5cff;
+  --muted:#9aa4b2;
+  --glass: rgba(255,255,255,0.03);
+  --success:#10b981;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, Roboto, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, #071224 0%, #071629 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted);
+  padding:24px;
+}
+.app{width:100%;max-width:420px}
+.calculator{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:16px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+  padding:18px;
+  backdrop-filter: blur(6px);
+}
+.screen{
+  height:84px;
+  background:var(--glass);
+  border-radius:12px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:flex-end;
+  padding:18px;
+  font-size:28px;
+  color: #e6eef6;
+  overflow-wrap:anywhere;
+  box-shadow: inset 0 -6px 18px rgba(10,14,20,0.6);
+}
+.button-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:12px;
+  margin-top:16px;
+}
+.btn{
+  background: linear-gradient(180deg,#0f1a2b, #09121b);
+  border: none;
+  color:#e6eef6;
+  padding:18px 12px;
+  font-size:18px;
+  border-radius:10px;
+  cursor:pointer;
+  transition: transform .06s ease, box-shadow .06s ease, background .06s ease;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.45);
+}
+.btn:active{transform: translateY(1px)}
+.btn-op{
+  background: linear-gradient(180deg, rgba(124,92,255,0.14), rgba(124,92,255,0.08));
+  color: var(--accent);
+  box-shadow: 0 6px 20px rgba(124,92,255,0.08);
+}
+.btn-eq{
+  background: linear-gradient(180deg,var(--accent), #5b3cff);
+  color: #fff;
+  grid-column: 4 / 5;
+}
+.btn:focus{outline:2px solid rgba(124,92,255,0.16);outline-offset:2px}
+.credit{margin:12px 0 0;font-size:13px;text-align:center;color:var(--muted)}
+/* Responsive tweaks */
+@media (max-width:420px){
+  .screen{font-size:22px;height:72px}
+  .btn{padding:16px;font-size:16px}
+}
+/* Small accessibility helpers */
+.btn[aria-pressed="true"]{box-shadow: 0 8px 24px rgba(0,0,0,0.35)}
