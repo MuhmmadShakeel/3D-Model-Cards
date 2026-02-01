@@ -1,4 +1,4 @@
-/* Modern, responsive calculator styling */
+/* Modern, professional scientific calculator styling */
 :root{
   --bg:#0f1724;
   --panel:#0b1220;
@@ -19,7 +19,7 @@ body{
   color:var(--muted);
   padding:24px;
 }
-.app{width:100%;max-width:420px}
+.app{width:100%;max-width:500px}
 .calculator{
   background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
   border-radius:16px;
@@ -70,10 +70,7 @@ body{
 }
 .btn:focus{outline:2px solid rgba(124,92,255,0.16);outline-offset:2px}
 .credit{margin:12px 0 0;font-size:13px;text-align:center;color:var(--muted)}
-/* Responsive tweaks */
-@media (max-width:420px){
+@media (max-width:500px){
   .screen{font-size:22px;height:72px}
   .btn{padding:16px;font-size:16px}
 }
-/* Small accessibility helpers */
-.btn[aria-pressed="true"]{box-shadow: 0 8px 24px rgba(0,0,0,0.35)}

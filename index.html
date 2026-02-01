@@ -4,40 +4,59 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <title>Calculator</title>
+  <title>Scientific Calculator</title>
 </head>
 <body>
   <main class="app">
-    <section class="calculator" role="application" aria-label="Calculator">
+    <section class="calculator" role="application" aria-label="Scientific Calculator">
       <div class="screen" id="screen" aria-live="polite" aria-atomic="true">0</div>
       <div class="button-grid">
+
+        <!-- Top row operations -->
         <button class="btn btn-op" data-action="all-clear">AC</button>
         <button class="btn btn-op" data-action="clear">C</button>
         <button class="btn btn-op" data-action="back">⌫</button>
         <button class="btn btn-op" data-value="/">÷</button>
 
+        <!-- Scientific functions row -->
+        <button class="btn btn-op" data-action="func" data-value="sin(">sin</button>
+        <button class="btn btn-op" data-action="func" data-value="cos(">cos</button>
+        <button class="btn btn-op" data-action="func" data-value="tan(">tan</button>
+        <button class="btn btn-op" data-value="*">×</button>
+
+        <button class="btn btn-op" data-action="func" data-value="log(">log</button>
+        <button class="btn btn-op" data-action="func" data-value="ln(">ln</button>
+        <button class="btn btn-op" data-action="func" data-value="sqrt(">√</button>
+        <button class="btn btn-op" data-value="-">−</button>
+
+        <!-- Numbers -->
         <button class="btn" data-value="7">7</button>
         <button class="btn" data-value="8">8</button>
         <button class="btn" data-value="9">9</button>
-        <button class="btn btn-op" data-value="*">×</button>
+        <button class="btn btn-op" data-value="+">+</button>
 
         <button class="btn" data-value="4">4</button>
         <button class="btn" data-value="5">5</button>
         <button class="btn" data-value="6">6</button>
-        <button class="btn btn-op" data-value="-">−</button>
+        <button class="btn btn-op" data-action="power" data-value="^">xʸ</button>
 
         <button class="btn" data-value="1">1</button>
         <button class="btn" data-value="2">2</button>
         <button class="btn" data-value="3">3</button>
-        <button class="btn btn-op" data-value="+">+</button>
+        <button class="btn btn-op" data-action="plus-minus">±</button>
 
-        <button class="btn" data-action="plus-minus">±</button>
         <button class="btn" data-value="0">0</button>
         <button class="btn" data-value=".">.</button>
+        <button class="btn btn-op" data-value="(">(</button>
+        <button class="btn btn-op" data-value=")">)</button>
+
+        <!-- Constants and result -->
+        <button class="btn btn-op" data-value="Math.PI">π</button>
+        <button class="btn btn-op" data-value="Math.E">e</button>
         <button class="btn btn-eq" data-action="equals">=</button>
       </div>
     </section>
-    <p class="credit">Simple, accurate, and accessible calculator</p>
+    <p class="credit">Professional Scientific Calculator</p>
   </main>
 
   <script src="script.js" defer></script>
